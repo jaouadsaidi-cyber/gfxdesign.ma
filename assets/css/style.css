@@ -216,6 +216,8 @@ figure { margin: 0; }
   --papier: #1a1d22; --blanc: #22262c; --trait-clair: #323840;
   --encre: #eceef1; --encre-douce: #a7aeb9; --rouge: #e0313a;
 }
+/* Petits textes rouges sur anthracite : rouge clair pour atteindre le contraste 4,5:1 (contrôle axe 06/12/2026). */
+.section--claire .surtitre, .section--claire .metier__num { color: var(--rouge-clair); }
 .section--claire { background: var(--papier); color: var(--encre); border-block: 1px solid var(--trait); }
 .section--sombre { background: var(--nuit); color: var(--texte-clair); }
 .section__tete { max-width: 780px; margin-bottom: clamp(36px, 5vw, 56px); }
@@ -436,15 +438,17 @@ figure { margin: 0; }
 :lang(ar) .mentions h1, :lang(ar) .mentions h2 { line-height: 1.4; }
 .mentions p { color: var(--encre-douce); }
 .mentions p + p { margin-top: 10px; }
-.mentions .surtitre { color: var(--rouge); }
+.mentions .surtitre { color: var(--rouge-clair); }
 .mentions__liste { margin: 18px 0 0; border-top: 1px solid var(--trait-clair); }
 .mentions__liste > div { display: grid; grid-template-columns: minmax(150px, 220px) 1fr; gap: 4px 20px; padding: 12px 0; border-bottom: 1px solid var(--trait-clair); }
 .mentions__liste dt { font: 500 .78rem/1.6 var(--police-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--encre-douce); }
 :lang(ar) .mentions__liste dt { font-family: var(--police-texte); letter-spacing: 0; font-size: .9rem; }
 .mentions__liste dd { margin: 0; overflow-wrap: anywhere; }
-.mentions__liste a { color: var(--rouge); }
+.mentions__liste a { color: var(--rouge-clair); }
 .mentions__maj { margin-top: 40px; font-size: .9rem; }
 .mentions .bouton { margin-top: 24px; }
+.mentions .bouton--rouge { background: #c8232b; }
+.mentions .bouton--rouge:hover { background: var(--rouge-vif); }
 @media (max-width: 600px) { .mentions__liste > div { grid-template-columns: 1fr; } }
 
 /* --- Bouton WhatsApp ------------------------------------------------------------------------ */
