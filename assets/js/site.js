@@ -41,6 +41,9 @@
       var s = h.charAt(0) === "#" ? document.querySelector(h) : null;  // autres pages : liens « /#section »
       if (s) obs.observe(s);
     });
+    /* Retour en haut de page : plus aucun lien actif */
+    var accueil = document.querySelector(".accueil");
+    if (accueil) obs.observe(accueil);
   }
 
   /* Formulaire de contact

@@ -27,8 +27,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="/assets/css/style.css?v=16">
-<link rel="preload" as="image" href="/assets/img/accueil-camera.webp">
+<link rel="stylesheet" href="/assets/css/style.css?v=18">
+<link rel="preload" as="image" href="/assets/img/accueil-scene.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "GfxDesign", "legalName": "SARL GFXDESIGN", "url": "https://gfxdesign.ma/", "logo": "https://gfxdesign.ma/assets/img/icone-512.png", "image": "https://gfxdesign.ma/assets/img/partage.jpg", "description": "Intégrateur et éditeur de solutions de vision industrielle à Tanger : contrôle qualité par caméra, logiciels maison, automatisme et formation, pour l'industrie au Maroc et à l'export.", "slogan": "First-rate partner for your industrial projects", "email": "info@gfxdesign.ma", "address": {"@type": "PostalAddress", "addressLocality": "Tanger", "addressCountry": "MA"}, "areaServed": ["MA", "Africa", "Europe", "Middle East"], "knowsAbout": ["Machine vision", "Industrial automation", "Quality inspection", "Industry 4.0"]}</script>
 </head>
 <body>
@@ -66,7 +66,7 @@
   <div class="conteneur accueil__grille">
     <div class="accueil__texte">
       <p class="surtitre surtitre--clair">Vision industrielle · Logiciels · Automatisme</p>
-      <h1 id="accueil-titre">Donnez des <em>yeux</em> à vos lignes de production.</h1>
+      <h1 id="accueil-titre">Donnez des <em>yeux</em> à vos lignes de production</h1>
       <p class="accueil__chapeau">GfxDesign conçoit, intègre et met en service des systèmes de vision industrielle pilotés par ses propres logiciels. Objectif : inspecter chaque pièce directement en ligne, écarter les défauts avant qu&#x27;ils n&#x27;atteignent vos clients et tirer parti de vos données de production.</p>
       <div class="accueil__actions">
         <a class="bouton bouton--rouge" href="#contact">Demander une étude de faisabilité <svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -74,14 +74,60 @@
       </div>
       <p class="accueil__lieu"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Basés à Tanger · Interventions au Maroc et à l&#x27;international</p>
     </div>
-    <figure class="ecran-cam">
-      <img src="/assets/img/accueil-camera.webp" alt="Bras robotisé équipé d&#x27;une caméra industrielle et de deux éclairages, au-dessus d&#x27;une pièce usinée" width="1200" height="947" fetchpriority="high">
-      <div class="ecran-cam__hud" aria-hidden="true">
-        <span class="hud hud--hg">CAM 01</span>
-        <span class="hud hud--hd"><i class="point-direct"></i>En ligne</span>
-        <span class="roi"><span class="roi__etiquette">ROI 01 · Contrôle</span></span>
-        <span class="mire"></span>
-        <span class="balayage"></span>
+  </div>
+
+  <figure class="scene">
+    <img src="/assets/img/accueil-scene.webp" alt="Bras robotisé équipé d&#x27;une caméra industrielle et de deux éclairages, au-dessus d&#x27;une pièce usinée" width="1800" height="1420" fetchpriority="high">
+    <div class="ecran-cam__hud" aria-hidden="true">
+      <span class="hud hud--hg">CAM 01</span>
+      <span class="hud hud--hd"><i class="point-direct"></i>En ligne</span>
+    </div>
+  </figure>
+
+  <!-- Écran de contrôle dessiné en HTML : la pièce de la photo, vue par la caméra (valeurs d'exemple) -->
+  <div class="conteneur">
+    <figure class="ihm">
+      <figcaption class="ihm__barre">
+        <span class="ihm__titre"><i class="point-direct"></i>Poste de contrôle · Carter usiné</span>
+        <span class="ihm__exemple">Écran d&#x27;illustration, valeurs d&#x27;exemple</span>
+      </figcaption>
+      <div class="ihm__corps">
+        <div class="ihm__vue">
+          <div class="ihm__cadre">
+          <img src="/assets/img/ihm-piece.webp" alt="Vue de la caméra en niveaux de gris : carter usiné sur son support, avec l&#x27;alésage et l&#x27;entraxe mesurés" width="1200" height="640" loading="lazy">
+          <span class="reperes" aria-hidden="true">
+            <span class="repere repere--zone" style="left:41%;top:19%;width:27%;height:46%"></span>
+            <span class="repere repere--rond" style="left:49.3%;top:31.5%;width:8%;height:15%"><b>Ø 42,02</b></span>
+            <span class="cote" style="left:28.2%;top:13%;width:16.2%"><b>117,96</b></span>
+          </span>
+          </div>
+          <span class="ihm__pied"><span>Pièce <bdi>1 284</bdi></span><span>CAM 01</span></span>
+        </div>
+        <div class="ihm__panneau">
+          <div class="ihm__verdict">
+            <span class="ihm__libelle">Dernière pièce</span>
+            <strong><i class="point-ok"></i>Bonne</strong>
+            <span class="ihm__duree">Contrôlée en <bdi dir="ltr">182 ms</bdi></span>
+          </div>
+          <table class="ihm__mesures">
+            <thead><tr><th scope="col">Caractéristique</th><th scope="col">Tolérance (mm)</th><th scope="col">Mesure</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Ø alésage</th><td><bdi dir="ltr">42,00 ± 0,05</bdi></td><td><bdi dir="ltr">42,02</bdi><i class="etat"></i></td></tr>
+              <tr><th scope="row">Entraxe</th><td><bdi dir="ltr">118,0 ± 0,1</bdi></td><td><bdi dir="ltr">117,96</bdi><i class="etat"></i></td></tr>
+              <tr><th scope="row">Planéité</th><td><bdi dir="ltr">≤ 0,05</bdi></td><td><bdi dir="ltr">0,03</bdi><i class="etat"></i></td></tr>
+              <tr><th scope="row">Taraudages</th><td><bdi dir="ltr">8</bdi></td><td><bdi dir="ltr">8</bdi><i class="etat"></i></td></tr>
+            </tbody>
+          </table>
+          <dl class="ihm__compteurs">
+            <div><dt>Contrôlées</dt><dd>1 284</dd></div>
+            <div><dt>Bonnes</dt><dd>1 279</dd></div>
+            <div class="ihm__ko"><dt>Rejetées</dt><dd>5</dd></div>
+          </dl>
+          <div class="ihm__courbe">
+            <p>Ø alésage sur les 60 dernières pièces, entre ses deux limites</p>
+            <div class="ihm__graphe"><svg class="ihm__svg" viewBox="0 0 400 80" aria-hidden="true" focusable="false"><path class="ihm__limite" d="M0 8H400M0 72H400"/><path class="ihm__nominal" d="M0 40H400"/><polyline class="ihm__trace" points="4.0,33.8 10.6,29.4 17.2,33.6 23.7,34.1 30.3,37.7 36.9,33.5 43.5,25.9 50.0,29.9 56.6,26.3 63.2,30.9 69.8,30.0 76.3,31.3 82.9,41.9 89.5,27.4 96.1,29.4 102.6,29.4 109.2,42.1 115.8,42.4 122.4,37.4 128.9,35.0 135.5,30.6 142.1,32.6 148.7,29.3 155.3,36.0 161.8,30.5 168.4,30.0 175.0,36.1 181.6,22.4 188.1,29.1 194.7,25.4 201.3,35.9 207.9,36.6 214.4,34.3 221.0,32.9 227.6,28.7 234.2,30.9 240.7,34.9 247.3,37.8 253.9,35.3 260.5,25.3 267.1,37.0 273.6,30.9 280.2,29.9 286.8,40.9 293.4,32.0 299.9,24.8 306.5,43.9 313.1,34.2 319.7,32.9 326.2,37.0 332.8,29.5 339.4,32.7 346.0,40.8 352.5,27.6 359.1,28.5 365.7,26.9 372.3,24.0 378.8,30.2 385.4,31.6 392.0,27.2"/><circle class="ihm__dernier" cx="392" cy="27.2" r="3.5"/></svg><span class="ihm__axe ihm__axe--haut">42,05</span><span class="ihm__axe ihm__axe--bas">41,95</span></div>
+          </div>
+        </div>
       </div>
     </figure>
   </div>
@@ -100,7 +146,7 @@
   <div class="conteneur">
     <header class="section__tete">
       <p class="surtitre">Nos métiers</p>
-      <h2 id="metiers-titre">Tout type d&#x27;industrie, des solutions clés en main</h2>
+      <h2 id="metiers-titre">De la caméra au rapport de production, une seule équipe</h2>
       <p class="section__intro">Du choix de la caméra au rapport de production, nous prenons en charge toute la chaîne du contrôle. Vous gagnez un partenaire qui maîtrise à la fois l&#x27;optique, le logiciel et l&#x27;automatisme.</p>
     </header>
     <div class="metiers">
@@ -184,13 +230,13 @@
         <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/></svg><strong>Analyser</strong><span>Base de données SQL, statistiques (ACP, AQL)</span></li>
         <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></svg><strong>Assister la décision</strong><span>Intelligence artificielle accélérée par GPU</span></li>
         <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg><strong>Communiquer</strong><span>E/S TOR, série, CAN, Ethernet</span></li>
-        <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><strong>Paramétrer</strong><span>Interface intuitive, aide en ligne</span></li>
+        <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><strong>Paramétrer</strong><span>Réglages guidés, aide en ligne</span></li>
         <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M8 13h8M8 17h6"/></svg><strong>Rapporter</strong><span>Comptes rendus XML et HTML</span></li>
         <li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13"/><path d="M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"/></svg><strong>Archiver</strong><span>En local, sur NAS ou dans le cloud</span></li>
       </ul>
       <figure class="fenetre">
         <img src="/assets/img/logiciel-ecran.webp" alt="Opérateur touchant l&#x27;écran d&#x27;un poste de vision : image caméra avec un défaut repéré, statistiques et compteurs bon ou mauvais" width="1024" height="768" loading="lazy">
-        <figcaption>Les résultats du contrôle, directement au pied de la machine.</figcaption>
+        <figcaption>Les résultats du contrôle, directement au pied de la machine</figcaption>
       </figure>
     </div>
     <div class="materiel">
@@ -321,6 +367,6 @@
   </div>
 </footer>
 
-<script src="/assets/js/site.js?v=16" defer></script>
+<script src="/assets/js/site.js?v=18" defer></script>
 </body>
 </html>
